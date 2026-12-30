@@ -1,33 +1,40 @@
+<p align="center">
+  <img src="Resources/ETOI.png" alt="ETOI — Electrotechnique Océan Indien" width="240">
+</p>
+
 # 🏭 Solyval EV1200 Service
 
 **Solyval EV1200 Service** est une application Windows de **maintenance, diagnostic et commande Modbus TCP** développée pour le site **SOLYVAL de Cambaie, La Réunion**.
 
 L'application a été créée comme **solution palliative de maintenance** autour de l'équipement **EV BAT 1200 N°3**, afin de permettre des opérations utiles lorsque la supervision **InduScreen** existante ne peut pas être modifiée faute d'environnement / clé de développement disponible.
 
-> **Version actuelle : v1.0.0**  
+> **Version actuelle : v1.0.1**\
 > **Site : SOLYVAL — Cambaie, La Réunion**  
 > **Équipement : EV BAT 1200 N°3**  
 > **Communication : Modbus TCP**  
 > **Port standard : TCP 502**  
 > **Framework : .NET Framework 4.8**  
-> **Développeur : Maxime Gonthier (`Maxime0328`)**
+> **Développeur : Maxime Gonthier**\
+> **Entreprise : ETOI — Electrotechnique Océan Indien**\
+> **GitHub professionnel :** [maxime-gonthier-etoi](https://github.com/maxime-gonthier-etoi)
 
 ---
 
 ## 📥 Télécharger l'application
 
-### ✅ Version v1.0.0
+### ✅ Version v1.0.1
 
 La version publiée est disponible ici :
 
-**[⬇️ Ouvrir la release v1.0.0](https://github.com/Maxime0328/WindowsFormSolyval-Release/releases/tag/v1.0.0)**
+**[⬇️ Ouvrir la release v1.0.1](https://github.com/Maxime0328/WindowsFormSolyval-Release/releases/tag/v1.0.1)**
 
-Une fois les fichiers ajoutés à la release, télécharger au minimum :
+Télécharger les fichiers de la release :
 
 - `SolyvalEV1200.exe`
 - `ModbusMG.dll`
+- `SolyvalEV1200.exe.config`
 
-Les deux fichiers doivent être placés **dans le même dossier**.
+Les fichiers doivent être placés **dans le même dossier**.
 
 Puis lancer :
 
@@ -337,7 +344,7 @@ Les informations de configuration peuvent être modifiées depuis l'interface sa
 |---|---|
 | Langage | C# |
 | Interface | Windows Forms |
-| Framework | .NET Framework 3.5 |
+| Framework | .NET Framework 4.8 |
 | Communication | Modbus TCP |
 | Port standard | TCP 502 |
 | Bibliothèque | `ModbusMG.dll` |
@@ -354,11 +361,17 @@ Solyval EV1200 Service a été développé pour répondre à un **besoin de main
 
 L'installation dispose d'une supervision **InduScreen** existante. L'application a été conçue comme outil complémentaire lorsqu'une modification directe de cette supervision n'était pas disponible dans le cadre de l'intervention.
 
-Le logiciel a été utilisé dans un contexte d'intervention réalisé avec **Actemium**, tout en restant un outil logiciel développé par son auteur pour répondre à la problématique technique rencontrée.
+L'application est maintenue par **Maxime Gonthier**, aujourd'hui chez **ETOI**, pour répondre à la problématique technique rencontrée sur le site.
 
 ---
 
-## 📦 Version v1.0.0
+## 📦 Version v1.0.1
+
+Mise à jour de l’entreprise et de l’identité visuelle : ETOI, coordonnées et GitHub professionnel du développeur.
+
+**[Solyval EV1200 Service v1.0.1](https://github.com/Maxime0328/WindowsFormSolyval-Release/releases/tag/v1.0.1)**
+
+### Historique — v1.0.0
 
 Première version client de Solyval EV1200 Service.
 
@@ -386,7 +399,9 @@ Consulter également la page de release :
 ## 👤 Auteur
 
 **Maxime Gonthier**  
-GitHub : **[`Maxime0328`](https://github.com/Maxime0328)**
+Entreprise : **ETOI — Electrotechnique Océan Indien**\
+GitHub professionnel : **[`maxime-gonthier-etoi`](https://github.com/maxime-gonthier-etoi)**\
+GitHub personnel : **[`Maxime0328`](https://github.com/Maxime0328)**
 
 ---
 
