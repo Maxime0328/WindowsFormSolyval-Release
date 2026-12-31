@@ -97,6 +97,8 @@ La période de lecture peut être adaptée suivant le réseau et les besoins de 
 
 L'onglet affiche également des informations de diagnostic sur le poste Windows, l'application, la cible automate et la communication.
 
+La zone **Informations système et diagnostic** affiche l’adresse IPv4 locale du PC, le masque de sous-réseau et la carte réseau correspondant à la route Windows vers l’automate configuré. Si la route ne peut pas être déterminée, les adresses IPv4 locales actives sont indiquées. Survoler ces informations pour consulter le détail des interfaces. Ce diagnostic s’actualise toutes les trois secondes même automate déconnecté ; il ne constitue pas un test de joignabilité.
+
 ---
 
 ## ⚙️ 2. EV BAT 1200 N°3
@@ -368,6 +370,9 @@ L'application est maintenue par **Maxime Gonthier**, aujourd'hui chez **ETOI**, 
 ## 📦 Version v1.0.1
 
 Mise à jour de l’entreprise et de l’identité visuelle : ETOI, coordonnées et GitHub professionnel du développeur.
+
+- Logo ETOI placé sous les crédits dans À propos, avec défilement commun.
+- Diagnostic réseau : adresse IPv4 locale, masque et carte réseau du PC.
 
 **[Solyval EV1200 Service v1.0.1](https://github.com/Maxime0328/WindowsFormSolyval-Release/releases/tag/v1.0.1)**
 
